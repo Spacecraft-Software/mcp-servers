@@ -40,5 +40,8 @@
   },
   "obscura": {
     "enabled": true
+  },
+  "browseros-neo": {
+    "enabled": true
   }
 }

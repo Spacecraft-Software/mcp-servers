@@ -141,3 +141,9 @@ extensions:
       - mcp
     enabled: true
     timeout: 300
+  browseros-neo:
+    name: browseros-neo
+    type: streamable_http
+    uri: http://127.0.0.1:9010/mcp
+    enabled: true
+    timeout: 300
