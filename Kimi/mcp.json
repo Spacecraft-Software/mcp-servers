@@ -76,6 +76,9 @@
     "obscura": {
       "command": "obscura",
       "args": ["mcp"]
+    },
+    "browseros-neo": {
+      "url": "http://127.0.0.1:9010/mcp"
     }
   }
 }

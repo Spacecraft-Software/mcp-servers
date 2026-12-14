@@ -81,6 +81,10 @@
       "command": "obscura",
       "args": ["mcp"],
       "disabled": false
+    },
+    "browseros-neo": {
+      "serverUrl": "http://127.0.0.1:9010/mcp",
+      "disabled": false
     }
   }
 }

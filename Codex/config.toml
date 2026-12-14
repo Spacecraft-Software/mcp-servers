@@ -83,3 +83,6 @@ GITHUB_READ_ONLY = "1"
 command = "obscura"
 args = ["mcp"]
 
+[mcp_servers.browseros-neo]
+url = "http://127.0.0.1:9010/mcp"
+

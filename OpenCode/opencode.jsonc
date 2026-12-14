@@ -108,6 +108,12 @@
       "command": ["obscura", "mcp"],
       "enabled": true,
       "timeout": 60000
+    },
+    "browseros-neo": {
+      "type": "remote",
+      "url": "http://127.0.0.1:9010/mcp",
+      "enabled": true,
+      "timeout": 60000
     }
   }
 }

@@ -293,6 +293,22 @@ args = ["mcp"]
 # a default-feature build (which is all nixpkgs offers) drops them from tools/list
 # without erroring. If they go missing, suspect the build, not this entry.
 
+[[servers]]
+name = "browseros-neo"
+transport = "http"
+# BrowserOS neo's MCP server, served by the running BrowserOS app itself — there is no
+# command to spawn, so the server is reachable only while BrowserOS is open, and only on
+# this machine. The port is NOT stable: BrowserOS documents that it "can change between
+# BrowserOS versions". After a BrowserOS upgrade, copy the address from its "Connect
+# another agent by hand" dialog, update it here, then render and deploy. Probed live at
+# 0.0.104 with an `initialize` POST: Streamable HTTP, no auth header needed.
+url = "http://127.0.0.1:9010/mcp"
+#
+# Unlike `obscura`, a headless engine with no state of its own, this is a real browser
+# that the user has signed into their accounts. Pairs with the `browseros-neo` agent
+# skill (`npx skills add browseros-ai/browseros --skill browseros-neo`), which is
+# installed per agent and not managed here.
+
 # ---------------------------------------------------------------------------
 # Hosts — where each host's template and live config files are.
 #

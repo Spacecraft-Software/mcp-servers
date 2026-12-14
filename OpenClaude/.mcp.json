@@ -90,6 +90,10 @@
       "type": "stdio",
       "command": "obscura",
       "args": ["mcp"]
+    },
+    "browseros-neo": {
+      "type": "http",
+      "url": "http://127.0.0.1:9010/mcp"
     }
   }
 }
