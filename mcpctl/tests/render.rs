@@ -232,7 +232,7 @@ fn round_trip_preserves_every_invocation() {
     }
 }
 
-/// Pins the host quirks that `CLAUDE.md` documents as traps.
+/// Pins the per-host dialect quirks (see `src/dialect.rs`) that are easy to get wrong.
 ///
 /// The round-trip test above reads and writes through the same dialect entry, so a
 /// field name that is wrong in the same way on both sides survives it. These

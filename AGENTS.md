@@ -30,8 +30,7 @@ generates, checks, and deploys them.
    server, which sat in all 13 templates and 6 of 15 live configs.
 4. **Live configs belong to their tools.** `deploy` replaces only the MCP block, keeps
    servers it does not manage byte-for-byte, re-parses before writing, and backs up
-   first. Do not weaken any of those; see `CLAUDE.md` § Deploying safely for why each
-   one exists.
+   first. Do not weaken any of those.
 5. **Emitters must write empty collections**, not skip them. `available_tools: []`
    belongs to goose, and dropping it is silent data loss in a file we do not own.
 6. **`serde_json` and `toml` are built with `preserve_order`.** Without it, env blocks

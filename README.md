@@ -143,7 +143,7 @@ that stops at `render` reaches no host while `git status` stays clean.
   in `mcp.toml`, and the VS Code override repeats them because an override replaces `env`
   wholesale rather than merging into it.
 - Schemas differ per host (e.g. Qwen uses `httpUrl`, Codex uses `http_headers`, Copilot
-  CLI omits the `mcpServers` wrapper). See `CLAUDE.md` for the full per-host schema table.
+  CLI omits the `mcpServers` wrapper). `mcpctl/src/dialect.rs` holds the full per-host table.
 - `sequential-thinking` is declared but disabled by default for **Claude Code only** —
   `.mcp.json` has no per-server disable field, so `ClaudeCode/settings.json` turns it off
   via `disabledMcpjsonServers`. Every other host runs it enabled. This is expressed once
@@ -212,8 +212,7 @@ populated by copying a template verbatim. `mcpctl fill-keys` is the supported pa
 
 | File | Reader |
 |---|---|
-| `AGENTS.md` | Generic agents — repository invariants, build/test commands, what not to edit |
-| `CLAUDE.md` | Claude Code — the same, plus the reasoning behind each safety property |
+| `AGENTS.md` | Every coding agent, Claude Code included — repository invariants, build/test commands, what not to edit |
 | `SKILL.md` | Skill loaders — `mcpctl`'s capability surface |
 | `CONTRIBUTING.md` | Human contributors |
 
