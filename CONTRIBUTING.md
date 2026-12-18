@@ -16,7 +16,7 @@ welcome and appreciated within the bounds set out below.
 - **Bug reports** — a config that doesn't load or a server that won't connect, with the
   host tool and version, the file, and the exact error.
 - **New host support** — a config template for another MCP-capable CLI or editor, in that
-  host's own dialect, following the layout in [`CLAUDE.md`](./CLAUDE.md).
+  host's own dialect, following the layout in [`AGENTS.md`](./AGENTS.md) ("Adding a host").
 - **Schema corrections** — a host changed its config format and a template is now stale.
 - **Documentation fixes** — typos, inaccuracies, broken links, clarifications.
 
@@ -34,8 +34,8 @@ welcome and appreciated within the bounds set out below.
 
 1. **Open an issue first** for non-trivial changes (e.g., adding a new host). Discuss the
    approach before writing the config.
-2. **Read [`CLAUDE.md`](./CLAUDE.md).** It documents the per-host schema table and the
-   dialect traps (e.g., Qwen's `httpUrl`, Codex's `http_headers`, Copilot CLI's missing
+2. **Read [`AGENTS.md`](./AGENTS.md)** and `mcpctl/src/dialect.rs`. They document the
+   per-host schema rules and the dialect traps (e.g., Qwen's `httpUrl`, Codex's `http_headers`, Copilot CLI's missing
    wrapper). New templates must match the host's real, current schema — verify with the
    host's own `mcp add` / `mcp list` where one exists.
 3. **Keep the same server set across hosts.** A change to one server should be reflected

@@ -8,7 +8,7 @@
 //! captured as data in [`HOSTS`] and interpreted by shared code. Adding a host is one
 //! table row.
 //!
-//! The traps documented in `CLAUDE.md` each reduce to a single field here: Qwen's
+//! The per-host dialect traps each reduce to a single field here: Qwen's
 //! `httpUrl` (rather than `url`), Codex's `http_headers` (rather than `headers`),
 //! opencode's `environment` (rather than `env`), and goose's `cmd`/`envs`/`uri`.
 //!
