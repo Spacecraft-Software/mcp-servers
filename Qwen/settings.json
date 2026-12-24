@@ -79,6 +79,9 @@
     },
     "browseros-neo": {
       "httpUrl": "http://127.0.0.1:9010/mcp"
+    },
+    "suno": {
+      "httpUrl": "https://api.suno.com/mcp"
     }
   }
 }

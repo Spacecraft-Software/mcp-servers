@@ -97,3 +97,7 @@ enabled = true
 url = "http://127.0.0.1:9010/mcp"
 enabled = true
 
+[mcp_servers.suno]
+url = "https://api.suno.com/mcp"
+enabled = true
+

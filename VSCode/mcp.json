@@ -94,6 +94,10 @@
 		"browseros-neo": {
 			"type": "http",
 			"url": "http://127.0.0.1:9010/mcp"
+		},
+		"suno": {
+			"type": "http",
+			"url": "https://api.suno.com/mcp"
 		}
 	},
 	"inputs": [

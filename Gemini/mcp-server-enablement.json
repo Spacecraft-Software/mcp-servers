@@ -43,5 +43,8 @@
   },
   "browseros-neo": {
     "enabled": true
+  },
+  "suno": {
+    "enabled": true
   }
 }

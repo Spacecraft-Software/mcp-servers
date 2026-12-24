@@ -147,3 +147,9 @@ extensions:
     uri: http://127.0.0.1:9010/mcp
     enabled: true
     timeout: 300
+  suno:
+    name: suno
+    type: streamable_http
+    uri: https://api.suno.com/mcp
+    enabled: true
+    timeout: 300

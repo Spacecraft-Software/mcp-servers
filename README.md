@@ -2,7 +2,7 @@
 
 Per-tool **MCP (Model Context Protocol) server configurations** for the coding agents
 and editors I use. Each directory holds the MCP config fragment for one host, in that
-host's own dialect. Fourteen servers are declared; every host wires up all fourteen
+host's own dialect. Sixteen servers are declared; every host wires up all sixteen
 except Claude Code, which omits two (see [Notes](#notes)):
 
 | Server | Transport | Endpoint / command | Auth |
@@ -21,6 +21,8 @@ except Claude Code, which omits two (see [Notes](#notes)):
 | **terminal** | stdio | `npx -y mcp-server-terminal` ([mcp-server-terminal](https://github.com/aybelatchane/mcp-server-terminal)) — TUI/CLI terminal automation | none |
 | **github** | stdio | `nix run nixpkgs#github-mcp-server -- stdio` ([github-mcp-server](https://github.com/github/github-mcp-server)) — repos, issues, PRs, Actions. Shipped **read-only** (`GITHUB_READ_ONLY=1`) and trimmed to `context,repos,issues,pull_requests,actions` | `GITHUB_PERSONAL_ACCESS_TOKEN` |
 | **obscura** | stdio | `obscura mcp` ([obscura](https://github.com/h4ckf0r0day/obscura), Nix-provided by Bravais) — headless browser automation on a real V8 isolate: navigate, click, fill forms, tabs, cookies, extract. No Chromium, no Node. `browser_screenshot` and `browser_pdf` require the `render` build feature | none |
+| **browseros-neo** | http | `http://127.0.0.1:9010/mcp` — the running BrowserOS neo app | none |
+| **suno** | http | `https://api.suno.com/mcp` — Suno music generation and library ([setup](https://help.suno.com/en/articles/14551425)) | OAuth sign-in per host |
 
 The `npx`-based servers need Node.js 18+. `brave-search`, `perplexity`, `github`, and
 `filesystem` need a token or path filled in before they work (see Notes).
