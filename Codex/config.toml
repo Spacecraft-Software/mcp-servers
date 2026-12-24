@@ -86,3 +86,6 @@ args = ["mcp"]
 [mcp_servers.browseros-neo]
 url = "http://127.0.0.1:9010/mcp"
 
+[mcp_servers.suno]
+url = "https://api.suno.com/mcp"
+

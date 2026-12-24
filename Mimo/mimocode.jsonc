@@ -114,6 +114,12 @@
       "url": "http://127.0.0.1:9010/mcp",
       "enabled": true,
       "timeout": 60000
+    },
+    "suno": {
+      "type": "remote",
+      "url": "https://api.suno.com/mcp",
+      "enabled": true,
+      "timeout": 60000
     }
   }
 }

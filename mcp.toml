@@ -309,6 +309,16 @@ url = "http://127.0.0.1:9010/mcp"
 # skill (`npx skills add browseros-ai/browseros --skill browseros-neo`), which is
 # installed per agent and not managed here.
 
+[[servers]]
+name = "suno"
+transport = "http"
+# Suno's hosted MCP server. No key and no `[[secrets]]` entry: it answers an
+# unauthenticated request with 401 and OAuth resource metadata, so each host signs in
+# through the browser and stores its own token. The granted scopes include
+# `credits:spend`, so tool calls can use up Suno credits.
+# Setup per client: https://help.suno.com/en/articles/14551425
+url = "https://api.suno.com/mcp"
+
 # ---------------------------------------------------------------------------
 # Hosts — where each host's template and live config files are.
 #
